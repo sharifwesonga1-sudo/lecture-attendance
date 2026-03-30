@@ -1,0 +1,30 @@
+# Database files - exclude ALL .sql files
+*.sql
+database.sql
+db_backup.sql
+*.sql.gz
+
+# Database backup folders
+database-backup/
+backups/
+db-exports/
+
+# XAMPP specific
+.htaccess
+error_log
+php_errors.log
+
+# Configuration files
+config.php
+.env
+*.env
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
